@@ -1,0 +1,1 @@
+This page will describe Census Data collection and best practices.
