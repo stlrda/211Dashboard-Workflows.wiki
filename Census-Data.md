@@ -31,4 +31,4 @@ The census data for this project should be collected at the "Census Tract" and "
 
 After all zip files have been downloaded from the census data site, follow these next steps to insure successful update of census data in the 211Dashboard database.
 
-SVI and MUA scores - how to get
+**#TODO** SVI and MUA scores - how to get these and incorporate with census data
