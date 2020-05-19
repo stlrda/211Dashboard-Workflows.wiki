@@ -10,12 +10,20 @@ There are 5 main DAGs within this project. The description and components of eac
     - This DAG creates the database environment at "startup" time. 
     - Creates and defines all database tables
     - Backfills unemployment data (2019)
-    - Populates "static" data tables (i.e. Census data, funding data)
+    - Populates "static" data tables (e.g. Census data, funding data)
 
 2. **Daily DAG**
+    - This DAG runs daily to keep the COVID-19 and United Way 211 data up-to-date.
 
 3. **Weekly DAG**
+    - This DAG runs weekly and updates the Missouri Unemployment Claims counts data.
 
 4. **Monthly DAG**
+    - This DAG runs monthly and updates the Unemployment Statistics data from the Bureau of Labor and Statistics.
 
 5. **Manual Update DAG**
+    - Planning to use this DAG to manually trigger the update of "static" data in the database.
+    - This includes Funding data and Census data, maybe more (?)
+    - Note everything will most likely get updated (if "static" files aren't updated in the AWS S3 bucket, DAG will end up pulling in the exact same data as before).
+
+More to Come!
