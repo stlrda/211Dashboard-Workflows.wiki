@@ -5,8 +5,8 @@ The census data for this project should be collected at the "Census Tract" and "
 1. Navigate to [data.census.gov](https://data.census.gov/cedsci/).
 2. Click **Advanced Search** below the search bar.
 3. In the **BROWSE FILTERS** section, choose the appropriate filters.
-    * Years - most recent (e.g. "2018")
-    * Geography - "Tract" or "County" within (state) "Missouri" and "Illinois"; select All [Grouping] within [State]
+    * **Years** - most recent (e.g. "2018")
+    * **Geography** - "Tract" or "County" within (state) "Missouri" and "Illinois"; select All [Grouping] within [State]
 4. For each category listed below, follow steps 5-9:
     * Item 1
     * Item 2
