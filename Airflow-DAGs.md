@@ -12,10 +12,10 @@ There are 5 main DAGs within this project. The description and components of eac
     - Backfills unemployment data (2019)
     - Populates "static" data tables (i.e. Census data, funding data)
 
-2. Daily DAG
+**2. Daily DAG**
 
-3. Weekly DAG
+**3. Weekly DAG**
 
-4. Monthly DAG
+**4. Monthly DAG**
 
-5. Manual Update DAG
+**5. Manual Update DAG**
