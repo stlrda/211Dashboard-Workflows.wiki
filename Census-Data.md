@@ -29,4 +29,6 @@ The census data for this project should be collected at the "Census Tract" and "
 8. Select appropriate table, and download zip file.
 9. Use your browser's "back" navigation button to return to the Advanced Search page *without* clearing your selected filters.
 
-After all zip files have been downloaded from the census data site, follow these steps to insure successful update of census data in the 211Dashboard database.
+After all zip files have been downloaded from the census data site, follow these next steps to insure successful update of census data in the 211Dashboard database.
+
+SVI and MUA scores - how to get
