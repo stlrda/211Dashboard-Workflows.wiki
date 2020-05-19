@@ -6,11 +6,15 @@ Where, in the example above, Scrape_Data could represent a Python Operator class
 
 There are 5 main DAGs within this project. The description and components of each are mapped out below:
 
-* Startup DAG
+1. Startup DAG
     - This DAG creates the database environment at "startup" time. 
     - Creates and defines all database tables
     - Backfills unemployment data; populates "static" data tables (i.e. Census data, funding data).
-* Daily DAG
-* Weekly DAG
-* Monthly DAG
-* Manual Update DAG
+
+2. Daily DAG
+
+3. Weekly DAG
+
+4. Monthly DAG
+
+5. Manual Update DAG
