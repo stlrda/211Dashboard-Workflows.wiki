@@ -7,6 +7,7 @@ Where, in the example above, **Scrape_Data** could represent a Python Operator c
 There are 5 main DAGs within this project. The description and components of each are mapped out below:
 
 **1. Startup DAG**
+    
     - This DAG creates the database environment at "startup" time. 
     - Creates and defines all database tables
     - Backfills unemployment data (2019)
