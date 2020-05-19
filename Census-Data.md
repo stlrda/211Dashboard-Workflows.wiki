@@ -7,7 +7,7 @@ The census data for this project should be collected at the "Census Tract" and "
 3. In the "BROWSE FILTERS" section, choose the appropriate filters.
     * Years - most recent (e.g. "2018")
     * Geography - "Tract" or "County" within (state) "Missouri" and "Illinois"; select All [Grouping] within [State]
-4. For each category listed below, follow steps 5-7:
+4. For each category listed below, follow steps 5-8:
     * Item 1
     * Item 2
 5. Confirm your "Selected Filters" are correct (listed at the bottom of the page).
@@ -15,4 +15,4 @@ The census data for this project should be collected at the "Census Tract" and "
 7. Click "SEARCH" button.
 8. Select appropriate table, and download zip file.
 
-After, all zip files have been downloaded from the census data site. Follow these steps to insure successful update of census data in the 211Dashboard database.
+After all zip files have been downloaded from the census data site, follow these steps to insure successful update of census data in the 211Dashboard database.
