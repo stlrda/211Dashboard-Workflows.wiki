@@ -3,17 +3,17 @@ The following information will describe how one should go about collecting Censu
 The census data for this project should be collected at the "Census Tract" and "County" level. The following steps describe the data collection process. <br>
 
 1. Navigate to [data.census.gov](https://data.census.gov/cedsci/).
-2. Click "Advanced Search" below the search bar.
-3. In the "BROWSE FILTERS" section, choose the appropriate filters.
+2. Click **Advanced Search** below the search bar.
+3. In the **BROWSE FILTERS** section, choose the appropriate filters.
     * Years - most recent (e.g. "2018")
     * Geography - "Tract" or "County" within (state) "Missouri" and "Illinois"; select All [Grouping] within [State]
 4. For each category listed below, follow steps 5-9:
     * Item 1
     * Item 2
-5. Confirm your "Selected Filters" are correct (listed at the bottom of the page).
+5. Confirm your **Selected Filters** are correct (listed at the bottom of the page).
 6. Type category in advanced search bar.
-7. Click "SEARCH" button.
+7. Click **SEARCH** button.
 8. Select appropriate table, and download zip file.
-9. Use your browser's "back" navigation button to return to the Advanced Search page without clearing your selected filters.
+9. Use your browser's "back" navigation button to return to the Advanced Search page *without* clearing your selected filters.
 
 After all zip files have been downloaded from the census data site, follow these steps to insure successful update of census data in the 211Dashboard database.
