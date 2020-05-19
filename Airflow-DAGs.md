@@ -9,7 +9,8 @@ There are 5 main DAGs within this project. The description and components of eac
 1. Startup DAG
     - This DAG creates the database environment at "startup" time. 
     - Creates and defines all database tables
-    - Backfills unemployment data; populates "static" data tables (i.e. Census data, funding data).
+    - Backfills unemployment data (2019)
+    - Populates "static" data tables (i.e. Census data, funding data)
 
 2. Daily DAG
 
