@@ -8,8 +8,21 @@ The census data for this project should be collected at the "Census Tract" and "
     * **Years** - most recent (e.g. "2018")
     * **Geography** - "Tract" or "County" within (state) "Missouri" and "Illinois"; select All [Grouping] within [State]
 4. For each category listed below, follow steps 5-9:
-    * Item 1
-    * Item 2
+    * Total Population
+    * Disability Characteristics
+    * Educational Attainment
+    * Age and Sex
+    * Employment Status
+    * Hispanic or Latino Origin (Note: this is how the census defines "ethnicity" which is different from "race")
+    * Health Insurance Coverage Status
+    * Housing Tenure
+    * Income Inequality
+    * Internet Subscriptions
+    * Median Income
+    * Per Capita Income
+    * Poverty Status
+    * Race
+    * Means of Transportation to Work
 5. Confirm your **Selected Filters** are correct (listed at the bottom of the page).
 6. Type category in advanced search bar.
 7. Click **SEARCH** button.
