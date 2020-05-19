@@ -1,1 +1,3 @@
-This page will describe the logic behind the Airflow DAGs that are creating our pipeline.
+Apache Airflow is used to incrementally update data in the 211Dashboard project's database. Airflow uses DAG (or Directed Acyclic Graphs); each DAG is a collection of all the tasks you want to run, organized in a way that reflects their relationships and dependencies. For example, after scraping data from the web one would want to load that data into the database, so a simple DAG structure may look like this:
+
+Scrape_Data --> Load_Data
