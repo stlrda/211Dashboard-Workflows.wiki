@@ -1,9 +1,9 @@
 The RDA 211 dashboard encompasses the following segments of data
+* [Census Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data)
 * 211 calls data
 * Covid-19 data
-* Unemployement Claims data
+* [Unemployement Claims data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Unemployment-Data)
 * Uemployment statistics (subset taken from Bureau of Labor Statistics)
-* Census data
 * Regional funding data
 
 The RDA data are hosted in PostgreSQL RDBMS.
