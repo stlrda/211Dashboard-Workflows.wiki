@@ -1,5 +1,5 @@
 The RDA 211 dashboard encompasses the following segments of data
-* [Census Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data)
+* [Census Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data-Collection)
 * 211 calls data
 * Covid-19 data
 * Unemployement Claims data
