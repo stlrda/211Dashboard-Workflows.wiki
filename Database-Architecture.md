@@ -9,7 +9,9 @@ The RDA 211 dashboard encompasses the following segments of data
 The RDA data are hosted in PostgreSQL RDBMS.
 
 ## Data Flow
-The data segments are taken from their respective sources - as stated in the corresponding pages.
+### Staging
+The data for the segments are taken from their respective sources - as stated in the corresponding pages - and put into staging tables. [Covid data are taken from disparate sources and flows into 3 different staging tables - that are appropriately named.]
 
-
+# Data Objects
+Individual data obejects are created with corresponding comments describing the funciton of the object 
  
