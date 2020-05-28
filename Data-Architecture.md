@@ -12,6 +12,11 @@ The RDA data are hosted in PostgreSQL RDBMS.
 ### Staging
 The data for the segments are taken from their respective sources - as stated in the corresponding pages - and put into staging tables. [Covid data are taken from disparate sources and flows into 3 different staging tables - that are appropriately named.]
 
-# Data Objects
-Individual data obejects are created with corresponding comments describing the funciton of the object 
+## Data Objects
+Individual data obejects (tables and views) are created with corresponding comments that describe the funciton / purpose of the object and the source of data. [Comments of individual objects can be checked by 
+
+## Scripts
+### DDL Scripts
+### DML Scripts
+### Admin Scripts
  
