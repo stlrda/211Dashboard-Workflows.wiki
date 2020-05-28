@@ -4,6 +4,7 @@ This process is expected to occur periodically over the next couple of years.
 
 
 ----- NOTES -------
+
 Data to be updated:
 - covid-19 data (in case the reporting method changes and the data source changes past data; what is the likelihood?)
 - unemployment claims (similar reason as above... past claims numbers may be adjusted - ?)
