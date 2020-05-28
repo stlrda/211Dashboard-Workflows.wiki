@@ -2,6 +2,8 @@ The following information describes how one should go about collecting Census da
 
 The census data for this project should be collected at the "Census Tract" and "County" level. The following steps describe the data collection process. <br>
 
+## Download Steps
+
 1. Navigate to [data.census.gov](https://data.census.gov/cedsci/).
 2. Click **Advanced Search** below the search bar.
 3. In the **BROWSE FILTERS** section, choose the appropriate filters.
