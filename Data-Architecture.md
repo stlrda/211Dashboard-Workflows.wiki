@@ -14,15 +14,15 @@ There is No data processing needs for the dashboard, except for basic data aggre
 ### Staging objects
 The data for the segments are taken from their respective sources - as stated in the corresponding pages - and put into staging tables. [Covid data are taken from disparate sources and flows into 3 different staging tables - that are appropriately named.] No data manipulation occurs while downloading data into staging tables from corresponding data source(s) - except, of course, translating the blank, NaN values as ***NULL***s.
 
-Core tables 
+Staging tables undergo a complete refresh (all data are wiped out using TRUNCATE statements and a fresh dataset is used to load data). At present, complete data bulk offers a simpler solution and the data bulk is not too prohibitive and is not detremental to performance.
 
 All staging tbles have names with "***stg_***" prefix. 
 
-### Core 
+### Core objects
 
 
 ## Data Objects
-Data objects are named according to their purpose or data segment they contribute to and also to reflect the type of the object. As indicated earlier staging, core, and lookup objects are recognized by their respective prefix. Also, a view name contains ***vu_*** immediately following the ***stg_***, ***cre_***, or ***lkup_*** prefix. [All data objects with any of these three prefixes - ***stg_***, ***cre_***, or ***lkup_*** - are tables, unless indicated by the presence of ***vu_***.]
+Data objects are named according to their purpose or data segment they contribute to and also to reflect the type of the object. As indicated earlier staging, core, and lookup objects are recognized by their respective prefix. Also, a view name contains ***vu_*** immediately following the ***stg_***, ***cre_***, or ***lkup_*** prefix. [All data objects with any of these three prefixes (***stg_***, ***cre_***, or ***lkup_***) are tables, unless indicated by the presence of ***vu_***.]
 
 Individual data obejects (tables and views) are created with corresponding comments that succinctly describe the funciton / purpose of the object and the source of data. [Comments of individual objects can be checked intheir "Property" dialog (right-click the object and click on 'Properties...' submenu item at the end of the list).]
 
