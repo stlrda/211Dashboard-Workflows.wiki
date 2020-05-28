@@ -26,7 +26,13 @@ The census data for this project should be collected at the "Census Tract" and "
 5. Confirm your **Selected Filters** are correct (listed at the bottom of the page).
 6. Type category in advanced search bar.
 7. Click **SEARCH** button.
-8. Select appropriate table, and download zip file.
+8. Click on the appropriate table.
+9. Click **Download** (located near the top on the left side bar).
+10. Click to check the box next to the table you wish to download.
+11. Once the appropriate table is selected, click **Download Selected(1)**.
+12. Under the "Select Table Vintages" header be sure to check only the **1-Year** option for the date you've selected. The **1-Year** table vintage is sure to give the most relevant and up-to-date data.
+13. Click **Download** (bottom right).
+14. After your files are finished being prepared, click **Download Now**.
 9. Use your browser's "back" navigation button to return to the Advanced Search page *without* clearing your selected filters.
 
 After all zip files have been downloaded from the census data site, follow these next steps to insure successful update of census data in the 211Dashboard database.
