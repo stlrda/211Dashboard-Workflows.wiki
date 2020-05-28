@@ -9,8 +9,8 @@ The RDA 211 dashboard encompasses the following segments of data
 The RDA data are hosted in PostgreSQL RDBMS.
 
 ## Data Flow
-There is No data processing needs for the dashboard, except for basic data aggregation and cleansing if necessary. The data are downloaded into staging objects and moved into core tables of the respective data segments; the latter are the primar data objects used by the dashboard tools (e.g., Tableau). Lookup objects are used as reference data and to associated standardize data element values (e.g., GeoID is used instead of County-Name when comparing data facts across different data segments).
- 
+There is No data processing needs for the dashboard, except for basic data aggregation and cleansing if necessary. The data are downloaded into staging tables and moved into core tables of the respective data segments; the latter are used by the dashboard tools (e.g., Tableau) that perform analytics reporting on the data. Lookup objects (tables and views) are used as reference data and to associated standardize data element values (e.g., GeoID is used instead of County-Name when comparing data facts across different data segments).
+
 ### Staging objects
 The data for the segments are taken from their respective sources - as stated in the corresponding pages - and put into staging tables. [Covid data are taken from disparate sources and flows into 3 different staging tables - that are appropriately named.] No data manipulation occurs while downloading data into staging tables from corresponding data source(s) - except, of course, translating the blank, NaN values as ***NULL***s.
 
@@ -19,7 +19,9 @@ Staging tables undergo a complete refresh (all data are wiped out using TRUNCATE
 All staging tbles have names with "***stg_***" prefix. 
 
 ### Core objects
+Core objects are standardized and refined versions of the staging data objects. Unlike stqaging data tables, core data tables get feeds of incremental data. For individual data load cycles and purpose, a reference date is maintained in table ***cre_last_success_run_dt*** that indicates when the last chunk of data was successfully loaded into core table(s) from the corresponding staging table(s). 
 
+At the start of the run cycle (*daily*, *weekly*, or *monthly*), for a given core table, records on or after the *last successful run date* (***lst_success_dt*** attribute of table ***cre_last_success_run_dt***) are ***DELETE***d. All records with a reference date stanmp equal to or greater than the *last successful run date* are then transferred from corresponding staging table(s) to the core table being processed (all staging tables have an attribute with date or timestamp data type that is part of the (Natural) Primary Key). [An attribute ***buffer_cnt***, in table ***cre_last_success_run_dt*** may be used to wipe data from core going back one or more refresh cycles beyond the *last successful run date*, ensuring that no records a missed from the recent most refresh of the staging data or if thre were any revisions of the staging data (e.g., sometimes the weekly unemployment claims of the prior weeks may be revised / updated).]
 
 ## Data Objects
 Data objects are named according to their purpose or data segment they contribute to and also to reflect the type of the object. As indicated earlier staging, core, and lookup objects are recognized by their respective prefix. Also, a view name contains ***vu_*** immediately following the ***stg_***, ***cre_***, or ***lkup_*** prefix. [All data objects with any of these three prefixes (***stg_***, ***cre_***, or ***lkup_***) are tables, unless indicated by the presence of ***vu_***.]
