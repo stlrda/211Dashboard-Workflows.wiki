@@ -13,7 +13,7 @@ There is No data processing needs for the dashboard, except for basic data aggre
 
 These csv files in the S3 bucket are loaded into their respective staging tables (the files and staging tables have one-to-one correspondence). The data from staging tables are then moved into core tables of the respective data segments. The dashboard tools (e.g., Tableau), used for analytics reporting on the data, use core tables. 
 
-Lookup objects (tables and views) are used as reference data and to associate standardize data element values (e.g., GeoID is used instead of County-Name when comparing data facts across different data segments).
+Lookup objects (tables and views) are used as reference data and to associate standardized data element values (e.g., GeoID is used instead of County-Name when comparing data facts across different data segments).
 
 ### Staging objects
 The data for the segments are taken from their respective sources - as stated in the corresponding pages - and put into staging tables. [Covid data are taken from disparate sources and flows into 3 different staging tables - that are appropriately named.] No data manipulation occurs while downloading data into staging tables from corresponding data source(s) - except, of course, translating the blank, NaN values as ***NULL***s.
