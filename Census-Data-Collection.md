@@ -9,25 +9,20 @@ The census data for this project should be collected at the "Census Tract" and "
 | total population | Total Population | total_population |
 | disability characteristics | Disability Characteristics | disability_characteristics |
 | educational attainment | Educational Attainment for the Population 25 Years and Over | educational_attainment |
+| age and sex | | |
+| employment status | | |
+| hispanic or latino origin | | |
+| health insurance coverage status | | |
+| housing tenure | | |
+| income inequality | | |
+| internet subscriptions | | |
+| median income | | |
+| per capita income  | | |
+| poverty status | | |
+| race | | |
+| means of transportation to work | | |
 
-
-    * total population
-    * disability characteristics
-    * educational attainment
-    * age and sex
-    * employment status
-    * hispanic or latino origin (Note: this is how the census defines "ethnicity" which is different from "race")
-    * health insurance coverage status
-    * housing tenure
-    * income inequality
-    * internet subscriptions
-    * median income
-    * per capita income
-    * poverty status
-    * race
-    * means of transportation to work
-
-
+(** Note: Hispanic or Latino Origin is how the Census Bureau defines ethnicity, which is a different attribute than Race.)
 ## Download Steps
 
 First, create two folders: `Census_Tract` and `Census_County`.
