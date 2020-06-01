@@ -9,12 +9,12 @@ The census data for this project should be collected at the "Census Tract" and "
 | total population | Total Population | total_population |
 | disability characteristics | Disability Characteristics | disability_characteristics |
 | educational attainment | Educational Attainment for the Population 25 Years and Over | educational_attainment |
-| age and sex | | |
-| employment status | | |
-| hispanic or latino origin | | |
+| age and sex | Age and Sex | age_and_sex |
+| employment status | Employment Status | employment_status |
+| hispanic or latino origin | Hispanic or Latino Origin | hispanic_or_latino_origin |
 | health insurance coverage status | | |
 | housing tenure | | |
-| income inequality | | |
+| income inequality | Gini Index of Income Inequality | income_inequality |
 | internet subscriptions | | |
 | median income | | |
 | per capita income  | | |
