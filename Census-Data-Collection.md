@@ -2,6 +2,15 @@ The following information describes how one should go about collecting Census da
 
 The census data for this project should be collected at the "Census Tract" and "County" level. The following steps describe the data collection process. <br>
 
+### Search Category Table
+
+| Search Term | Census Table Name  | Downloaded Folder Name  |
+| :---------: | :----------------: | :---------------------: |
+| total population | Total Population | total_population |
+| disability characteristics | Disability Characteristics | disability_characteristics |
+| educational attainment | Educational Attainment for the Population 25 Years and Over | educational_attainment |
+
+
 ## Download Steps
 
 First, create two folders: `Census_Tract` and `Census_County`.
