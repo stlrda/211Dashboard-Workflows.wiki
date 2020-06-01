@@ -11,18 +11,6 @@ The census data for this project should be collected at the "Census Tract" and "
 | educational attainment | Educational Attainment for the Population 25 Years and Over | educational_attainment |
 
 
-## Download Steps
-
-First, create two folders: `Census_Tract` and `Census_County`.
-
-Use the steps outlined below to populate these two folders with the corresponding data.
-
-1. Navigate to [data.census.gov](https://data.census.gov/cedsci/).
-2. Click **Advanced Search** below the search bar.
-3. In the **BROWSE FILTERS** section, choose the appropriate filters.
-    * **Years** - select most recent (e.g. "2018")
-    * **Geography** - select ALL "Tract" OR "County" WITHIN (STATE) "Missouri" AND "Illinois"
-4. For each category listed below, follow steps 5-9:
     * total population
     * disability characteristics
     * educational attainment
@@ -38,6 +26,20 @@ Use the steps outlined below to populate these two folders with the correspondin
     * poverty status
     * race
     * means of transportation to work
+
+
+## Download Steps
+
+First, create two folders: `Census_Tract` and `Census_County`.
+
+Use the steps outlined below to populate these two folders with the corresponding data.
+
+1. Navigate to [data.census.gov](https://data.census.gov/cedsci/).
+2. Click **Advanced Search** below the search bar.
+3. In the **BROWSE FILTERS** section, choose the appropriate filters.
+    * **Years** - select most recent (e.g. "2018")
+    * **Geography** - select ALL "Tract" OR "County" WITHIN (STATE) "Missouri" AND "Illinois"
+4. For each "Search Term" listed in the **Search Category Table** above, follow steps 5-16.
 5. Confirm your **Selected Filters** are correct (listed at the bottom of the page).
 6. Type category in advanced search bar.
 7. Click **SEARCH** button.
