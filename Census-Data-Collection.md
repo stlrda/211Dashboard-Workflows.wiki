@@ -4,27 +4,31 @@ The census data for this project should be collected at the "Census Tract" and "
 
 ## Download Steps
 
+First, create two folders: `Census_Tract` and `Census_County`.
+
+Use the steps outlined below to populate these two folders with the corresponding data.
+
 1. Navigate to [data.census.gov](https://data.census.gov/cedsci/).
 2. Click **Advanced Search** below the search bar.
 3. In the **BROWSE FILTERS** section, choose the appropriate filters.
     * **Years** - select most recent (e.g. "2018")
     * **Geography** - select ALL "Tract" OR "County" WITHIN (STATE) "Missouri" AND "Illinois"
 4. For each category listed below, follow steps 5-9:
-    * Total Population
-    * Disability Characteristics
-    * Educational Attainment
-    * Age and Sex
-    * Employment Status
-    * Hispanic or Latino Origin (Note: this is how the census defines "ethnicity" which is different from "race")
-    * Health Insurance Coverage Status
-    * Housing Tenure
-    * Income Inequality
-    * Internet Subscriptions
-    * Median Income
-    * Per Capita Income
-    * Poverty Status
-    * Race
-    * Means of Transportation to Work
+    * total population
+    * disability characteristics
+    * educational attainment
+    * age and sex
+    * employment status
+    * hispanic or latino origin (Note: this is how the census defines "ethnicity" which is different from "race")
+    * health insurance coverage status
+    * housing tenure
+    * income inequality
+    * internet subscriptions
+    * median income
+    * per capita income
+    * poverty status
+    * race
+    * means of transportation to work
 5. Confirm your **Selected Filters** are correct (listed at the bottom of the page).
 6. Type category in advanced search bar.
 7. Click **SEARCH** button.
@@ -32,10 +36,14 @@ The census data for this project should be collected at the "Census Tract" and "
 9. Click **Download** (located near the top on the left side bar).
 10. Click to check the box next to the table you wish to download.
 11. Once the appropriate table is selected, click **Download Selected(1)**.
-12. Under the "Select Table Vintages" header be sure to check only the **1-Year** option for the date you've selected. The **1-Year** table vintage is sure to give the most relevant and up-to-date data.
+12. Under the "Select Table Vintages" header be sure to check only the **5-Year** option for the date you've selected. While the **1-Year** table vintage is sure to give the most relevant and up-to-date data, data by census tract does not include the **1-Year** option and data by county is missing many entries for the **1-Year** option. So you should select the **5-Year** vintage.
 13. Click **Download** (bottom right).
 14. After your files are finished being prepared, click **Download Now**.
-9. Use your browser's "back" navigation button to return to the Advanced Search page *without* clearing your selected filters.
+15. On your local machine, follow these steps:
+    * Unzip the newly downloaded folder (found in your `Downloads` folder). 
+    * Rename the unzipped folder to the search term (all lowercase, separated by underscores), for example, 'hispanic or latino origin' folder should be named `hispanic_or_latino_origin`. 
+    * Next move the downloaded folder to either the `Census_Tract` or `Census_County` folder (depending on which level the data corresponds to).
+16. Finally, back on your web browser, use your browser's "back" navigation button to return to the Advanced Search page *without* clearing your selected filters.
 
 After all zip files have been downloaded from the census data site, follow these next steps to insure successful update of census data in the 211Dashboard database.
 
