@@ -4,8 +4,8 @@ The census data for this project should be collected at the "Census Tract" and "
 
 ### Search Category Table
 
-| Search Term | Census Table Name  | Downloaded Folder Name  |
-| :---------: | :----------------: | :---------------------: |
+| Search Term | Census Table Name: ID  | Folder Name  |
+| :---------: | :--------------------: | :----------: |
 | total population | Total Population | total_population |
 | disability characteristics | Disability Characteristics | disability_characteristics |
 | educational attainment | Educational Attainment for the Population 25 Years and Over | educational_attainment |
