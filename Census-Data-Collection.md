@@ -12,15 +12,15 @@ The census data for this project should be collected at the "Census Tract" and "
 | age and sex | Age and Sex | age_and_sex |
 | employment status | Employment Status | employment_status |
 | hispanic or latino origin | Hispanic or Latino Origin | hispanic_or_latino_origin |
-| health insurance coverage status | | |
-| housing tenure | | |
+| health insurance coverage status | Types of Health Insurance Coverage By Age | health_insurance_coverage_status |
+| housing tenure | Total Population in Occupied Housing Units by Tenure | housing_tenure |
 | income inequality | Gini Index of Income Inequality | income_inequality |
-| internet subscriptions | | |
-| median income | | |
-| per capita income  | | |
-| poverty status | | |
-| race | | |
-| means of transportation to work | | |
+| internet subscriptions | Internet Subscriptions in Household | internet_subscription |
+| median household income | Median Household Income in the Past 12 Months (...) | median_household_income |
+| per capita income  | Per Capita Income in the Past 12 Months (...) | per_capita_income |
+| poverty status | Poverty Status in the Past 12 Months | poverty_status |
+| race | Race | race |
+| means of transportation to work | Means of Transportation to Work | means_of_transportation_to_work |
 
 (** Note: Hispanic or Latino Origin is how the Census Bureau defines ethnicity, which is a different attribute than Race.)
 ## Download Steps
