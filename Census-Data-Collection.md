@@ -68,4 +68,4 @@ To download the data, navigate to [svi.cdc.gov](https://svi.cdc.gov/data-and-too
 Select **data** > choose the **Year** and **Geography** of interest > choose the **Geography Type** and **File Type** > click **Go**.
 
 ### Medically Underserved Areas
-**Medically Underserved Areas/Populations** are areas or populations designated by Health Resources and Services Administration (HRSA) as having too few primary care providers, high infant mortality, high poverty or a high elderly population. 
+**Medically Underserved Areas/Populations** are areas or populations designated by the Health Resources and Services Administration (HRSA) as having too few primary care providers, high infant mortality, high poverty or a high elderly population. 
