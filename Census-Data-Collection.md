@@ -53,4 +53,11 @@ Use the steps outlined below to populate these two folders with the correspondin
 
 After all zip files have been downloaded from the census data site, follow these next steps to insure successful update of census data in the 211Dashboard database.
 
-**#TODO** SVI and MUA scores - how to get these and incorporate with census data
+## Additional Community Conditions Data
+
+The 211Dashboard project will also include the following community conditions scores:
+* Social Vulnerability Index (SVI)
+* Medically Underserved Area (MUA) Score
+
+### Socal Vulnerability Index (SVI)
+**Social vulnerability** refers to a number of factors&emdash;including poverty, lack of access to transportation, and crowded housing&emdash;that may weaken a community’s ability to prevent human suffering and financial loss in a disaster. The data can be found here
