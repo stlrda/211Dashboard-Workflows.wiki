@@ -60,4 +60,4 @@ The 211Dashboard project will also include the following community conditions sc
 * Medically Underserved Area (MUA) Score
 
 ### Socal Vulnerability Index (SVI)
-**Social vulnerability** refers to a number of factors—including poverty, lack of access to transportation, and crowded housing—that may weaken a community’s ability to prevent human suffering and financial loss in a disaster. The data can be found here.
+**Social vulnerability** refers to a number of factors—including poverty, lack of access to transportation, and crowded housing—that may weaken a community’s ability to prevent human suffering and financial loss in a disaster. The metric is provided by the Center for Disease Control and Prevention (CDC) and can be accessed (here)[https://svi.cdc.gov/data-and-tools-download.html].
