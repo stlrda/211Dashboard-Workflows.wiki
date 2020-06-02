@@ -61,3 +61,8 @@ The 211Dashboard project will also include the following community conditions sc
 
 ### Socal Vulnerability Index (SVI)
 **Social vulnerability** refers to a number of factors—including poverty, lack of access to transportation, and crowded housing—that may weaken a community’s ability to prevent human suffering and financial loss in a disaster. The metric is provided by the Center for Disease Control and Prevention (CDC) and can be accessed [here](https://svi.cdc.gov/data-and-tools-download.html).
+
+While the downloadable `.csv` file has many attributes, we are only interested in "RPL_THEMES" which gives an overall score for the area of interest. 
+
+To download the data, navigate to [svi.cdc.gov](https://svi.cdc.gov/data-and-tools-download.html). 
+Select **data** > choose the **Year** and **Geography** of interest > choose the **Geography Type** and **File Type** > click **Go**
