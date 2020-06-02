@@ -65,4 +65,7 @@ The 211Dashboard project will also include the following community conditions sc
 While the downloadable `.csv` file has many attributes, we are only interested in "RPL_THEMES" which gives an overall score for the area of interest. 
 
 To download the data, navigate to [svi.cdc.gov](https://svi.cdc.gov/data-and-tools-download.html). 
-Select **data** > choose the **Year** and **Geography** of interest > choose the **Geography Type** and **File Type** > click **Go**
+Select **data** > choose the **Year** and **Geography** of interest > choose the **Geography Type** and **File Type** > click **Go**.
+
+### Medically Underserved Areas
+**Medically Underserved Areas/Populations** are areas or populations designated by Health Resources and Services Administration (HRSA) as having too few primary care providers, high infant mortality, high poverty or a high elderly population. 
