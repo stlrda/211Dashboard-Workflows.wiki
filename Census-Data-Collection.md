@@ -13,7 +13,7 @@ The census data for this project should be collected at the "Census Tract" and "
 | employment status | Employment Status | employment_status |
 | hispanic or latino origin | Hispanic or Latino Origin | hispanic_or_latino_origin |
 | health insurance coverage status | Types of Health Insurance Coverage By Age | health_insurance_coverage_status |
-| housing tenure | Total Population in Occupied Housing Units by Tenure | housing_tenure |
+| tenure | Tenure | housing_tenure |
 | income inequality | Gini Index of Income Inequality | income_inequality |
 | internet subscriptions | Internet Subscriptions in Household | internet_subscription |
 | median household income | Median Household Income in the Past 12 Months (...) | median_household_income |
@@ -25,7 +25,7 @@ The census data for this project should be collected at the "Census Tract" and "
 (** Note: Hispanic or Latino Origin is how the Census Bureau defines ethnicity, which is a different attribute than Race.)
 ## Download Steps
 
-First, create two folders: `Census_Tract` and `Census_County`.
+First, create two folders: `census_tract` and `census_county`.
 
 Use the steps outlined below to populate these two folders with the corresponding data.
 
