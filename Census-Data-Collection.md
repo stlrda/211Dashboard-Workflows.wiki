@@ -1,4 +1,4 @@
-The following information describes how one should go about collecting Census data for the 211Dashboard project. Ideally, this process will be automated in the future; however, the Census Bureau's API does not include all the tables that are of interest to this project. <br>
+The following information describes how one should go about collecting Census data for the 211Dashboard project. Ideally, this process will be automated in the future; however, at this time, the Census Bureau's API does not include all of the tables that are of interest to this project. <br>
 
 The census data for this project should be collected at the "Census Tract" and "County" level. The following steps describe the data collection process. <br>
 
