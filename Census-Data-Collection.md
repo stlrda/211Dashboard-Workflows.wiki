@@ -37,22 +37,22 @@ Use the steps outlined below to populate these two folders with the correspondin
     * **Geography** - select ALL "Tract" OR "County" WITHIN (STATE) "Missouri" AND "Illinois"
 4. For each "Search Term" listed in the **Search Category Table** above, follow steps 5-16.
 5. Confirm your **Selected Filters** are correct (listed at the bottom of the page).
-6. Type category in advanced search bar.
+6. Type "Search Term" from the **Search Category Table** into the advanced search bar.
 7. Click **SEARCH** button.
-8. Click on the appropriate table.
+8. Click on the appropriate table (see "Census Table Name" in the **Search Category Table**).
 9. Click **Download** (located near the top on the left side bar).
 10. Click to check the box next to the table you wish to download.
-11. Once the appropriate table is selected, click **Download Selected(1)**.
-12. Under the "Select Table Vintages" header be sure to check only the **5-Year** option for the date you've selected. While the **1-Year** table vintage is sure to give the most relevant and up-to-date data, data by census tract does not include the **1-Year** option and data by county is missing many entries for the **1-Year** option. So you should select the **5-Year** vintage.
+11. Once the appropriate table is selected, click **Download Selected (1)**.
+12. Under the "Select Table Vintages" header be sure to check only the **5-Year** option for the date you've selected.
 13. Click **Download** (bottom right).
 14. After your files are finished being prepared, click **Download Now**.
 15. On your local machine, follow these steps:
     * Unzip the newly downloaded folder (found in your `Downloads` folder). 
-    * Rename the unzipped folder to the search term (all lowercase, separated by underscores), for example, 'hispanic or latino origin' folder should be named `hispanic_or_latino_origin`. 
+    * Rename the unzipped folder to the corresponding "Folder Name" in the **Search Category Table** (e.g., the data folder from the Hispanic or Latino Origin census table should be named `hispanic_or_latino_origin`). 
     * Next move the downloaded folder to either the `Census_Tract` or `Census_County` folder (depending on which level the data corresponds to).
 16. Finally, back on your web browser, use your browser's "back" navigation button to return to the Advanced Search page *without* clearing your selected filters.
 
-After all zip files have been downloaded from the census data site, follow these next steps to insure successful update of census data in the 211Dashboard database.
+After all zip files have been downloaded from the census data site, follow these next steps to add the additional community conditions data to the `census_tract` and `census_county` folders.
 
 ## Additional Community Conditions Data
 
@@ -66,7 +66,9 @@ The 211Dashboard project will also include the following community conditions sc
 While the downloadable `.csv` file has many attributes, we are only interested in "RPL_THEMES" which gives an overall score for the area of interest. 
 
 To download the data, navigate to [svi.cdc.gov](https://svi.cdc.gov/data-and-tools-download.html). 
-Select **data** > choose the **Year** and **Geography** of interest > choose the **Geography Type** and **File Type** > click **Go**.
+Select **data** > choose the most recent **Year** and appropriate **Geography** (e.g. United States) > choose the **Geography Type** (Census Tracts or Counties) and **File Type** (CSV File) > click **Go**.
+
+Do this for both Geography Types ("Census Tracts" and "Counties"). Place the `.csv` file in a folder named `svi` and add the folder to the `census_tract` and `census_county` folders, respectively.
 
 ### Medically Underserved Areas
 **Medically Underserved Areas/Populations** are areas or populations designated by the Health Resources and Services Administration (HRSA) as having too few primary care providers, high infant mortality, high poverty or a high elderly population. 
