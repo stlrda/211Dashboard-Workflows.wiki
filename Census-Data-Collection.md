@@ -78,7 +78,7 @@ Select "Shortage Areas" > Under the heading "Medically Underserved Areas/Populat
 
 Next, create a folder named `mua` in the `census_tract` and `census_county` folders. Add the downloaded file (`MUA_DET.csv`) to the `mua` folder in both the `census_tract` and `census_county` folders.
 
-In total, each of the census data folders should have 17 folders within. The script that generates the files for loading into the database uses this file structure (and the `census.json` file) to select the columns of interest from these tables and to aggregate the various columns as necessary. The last task is to push these folders to the AWS S3 bucket where the project's data is stored. Once in the S3 bucket, if the update_dag is triggered the census data will be updated in the database.
+In total, each of the census data folders should have 17 folders within. The script that generates the files for loading into the database uses this file structure (and the `census.json` file) to select the columns of interest from these tables and to aggregate the various columns as necessary. The last task is to push these folders to the AWS S3 bucket where the project's data is stored. Once in the S3 bucket, if the **update_dag** is triggered the census data will be updated in the database.
 
 ## S3 Upload
 
