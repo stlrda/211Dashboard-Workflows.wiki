@@ -72,3 +72,8 @@ Do this for both Geography Types ("Census Tracts" and "Counties"). Place the `.c
 
 ### Medically Underserved Areas
 **Medically Underserved Areas/Populations** are areas or populations designated by the Health Resources and Services Administration (HRSA) as having too few primary care providers, high infant mortality, high poverty or a high elderly population. 
+
+To download the MUA data, navigate to [data.hrsa.gov](https://data.hrsa.gov/data/download).
+Select "Shortage Areas" > Under the heading "Medically Underserved Areas/Populations (MUA/P) select **MUA/P-CSV** (the file should download immediately).
+
+Next, create a folder named `mua` in the `census_tract` and `census_county` folders. Add the downloaded file (`MUA_DET.csv`) to the `mua` folder in both the `census_tract` and `census_county` folders.
