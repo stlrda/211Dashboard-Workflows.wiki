@@ -2,8 +2,8 @@ The following information describes how one should go about collecting Census da
 
 ### Search Category Table
 
-| Search Term | Census Table Name: ID  | Folder Name  |
-| :---------: | :--------------------: | :----------: |
+| Search Term | Census Table Name  | Folder Name  |
+| :---------: | :----------------: | :----------: |
 | total population | Total Population | total_population |
 | disability characteristics | Disability Characteristics | disability_characteristics |
 | educational attainment | Educational Attainment for the Population 25 Years and Over | educational_attainment |
