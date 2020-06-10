@@ -49,7 +49,7 @@ Use the steps outlined below to populate these two folders with the correspondin
 15. On your local machine, follow these steps:
     * Unzip the newly downloaded folder (found in your `Downloads` folder). 
     * Rename the unzipped folder to the corresponding "Folder Name" in the **Search Category Table** (e.g., the data folder from the Hispanic or Latino Origin census table should be named `hispanic_or_latino_origin`). 
-    * Next move the downloaded folder to either the `Census_Tract` or `Census_County` folder (depending on which level the data corresponds to).
+    * Next move the downloaded folder to either the `census_Tract` or `census_County` folder (depending on which level the data corresponds to).
 16. Finally, back on your web browser, use your browser's "back" navigation button to return to the Advanced Search page *without* clearing your selected filters.
 
 After all zip files have been downloaded from the census data site, follow these next steps to add the additional community conditions data to the `census_tract` and `census_county` folders.
