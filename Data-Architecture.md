@@ -34,7 +34,11 @@ Data objects are named according to their purpose or data segment they contribut
 Individual data obejects (tables and views) are created with corresponding comments that succinctly describe the funciton / purpose of the object and the source of data. [Comments of individual objects can be checked intheir "Property" dialog (right-click the object and click on 'Properties...' submenu item at the end of the list).]
 
 ## Scripts
+All these objects are created, maintained, and managed using SQL scripts that are described below.
+
 ### DDL Scripts
+
+
 ### DML Scripts
 ### Admin Scripts
  
