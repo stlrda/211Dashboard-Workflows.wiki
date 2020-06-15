@@ -48,7 +48,7 @@ Data Manipulation Language (DML) scripts apply to INSERTing, UPDATing, or DELETi
 
 Some DML statements may be included in DDL scripts - to manually update the data created in Lookup tables (e.g., in the DDL script for zip-code lookup table - ***LKUP_ZIP_TRACT_GEOID***). Such DML statements may have been commented (enclosed between a matching pair of "**/\***" and "**\*/**") because they need to be executed only once. Appropriate comments have been added in that section to explain the operation.]
 
-
-
 ### Admin Scripts
- 
+Admin scripts pertain to files containing SQL Statements towards administering of the DB for appropriate usage by the user community. 
+
+At the current juncture, there is only one file in this category - one that lists the GRANT privileges for DB objects usage. These GRANT statements are contained in the file "***usr_dataviz_grnts.sql***".
