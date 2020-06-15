@@ -41,6 +41,14 @@ Data Dictionary Language (DDL) scripts apply to creation (CREATE statements) and
 
 The file names of DDL scripts are prefixed with ***crTbl_*** (for table creation) or ***crVu_*** (for view creation) [At present, only Tables and Views are created in the DB for RDA data.]
 
+Each object created in DDL has the corresponding CREATE COMMENT statement following its creation. The COMMENT on the object describes the details about the object's purpose, its data source, and any other relevant detail. Object comments can be see in the "***General***" tab of an object's "***Properties***". [In PostgreSQL (PgAdmin), right-click on the object-name in the left-pane and click on the "Properties" in the resulting menu.]
+
 ### DML Scripts
+Data Manipulation Language (DML) scripts apply to INSERTing, UPDATing, or DELETing of data from any object (table). Most of these are used for data migration form staging tables into the core tables. Other DML scripts are to appropriately set the "last-successfull-execution" timestamp (***lst_success_dt*** attribute of table ***cre_last_success_run_dt***)
+
+Some DML statements may be included in DDL scripts - to manually update the data created in Lookup tables (e.g., in the DDL script for zip-code lookup table - ***LKUP_ZIP_TRACT_GEOID***). Such DML statements may have been commented (enclosed between a matching pair of "**/\***" and "**\*/**") because they need to be executed only once. Appropriate comments have been added in that section to explain the operation.]
+
+
+
 ### Admin Scripts
  
