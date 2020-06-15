@@ -34,12 +34,12 @@ Data objects are named according to their purpose or data segment they contribut
 Individual data obejects (tables and views) are created with corresponding comments that succinctly describe the funciton / purpose of the object and the source of data. [Comments of individual objects can be checked intheir "Property" dialog (right-click the object and click on 'Properties...' submenu item at the end of the list).]
 
 ## Scripts
-All these objects are created, maintained, and managed using SQL scripts that are described below. All of the SQL scripts have comments in the file-header section (at the top), or for individual SQL-statements, or both. There are often comments for individual lines of SQL statements to explain or reason their existence. [Comment text is precedded by "***--***" or enclosed in a matching pair of "***/****" and "****/***".]
+All these objects are created, maintained, and managed using SQL scripts that are described below. All of the SQL scripts have comments in the file-header section (at the top), or for individual SQL-statements, or both. There are often comments for individual lines of SQL statements to explain or reason their existence. [Comment text is precedded by "***--***" or enclosed in a matching pair of "***/\****" and "***\*/***".]
 
 ### DDL Scripts
 Data Dictionary Language (DDL) scripts apply to creation (CREATE statements) and changes (ALTER statements) to data objects' structures. The ALTER statements may be used to change the structure of an objects (e.g., a table) to add a column or index. 
 
-The file names of DDL scripts are prefixed with ***crTbl_*** or ***crTbl_***
+The file names of DDL scripts are prefixed with ***crTbl_*** (for table creation) or ***crVu_*** (for view creation) [At present, only Tables and Views are created in the DB for RDA data.]
 
 ### DML Scripts
 ### Admin Scripts
