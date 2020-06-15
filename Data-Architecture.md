@@ -9,7 +9,7 @@ The RDA 211 dashboard encompasses the following segments of data
 The RDA data are hosted in PostgreSQL RDBMS.
 
 ## Data Flow
-There is No data processing needs for the dashboard, except for basic data aggregation and cleansing if necessary. The data are downloaded into csv files. [The attributes in csv files are pipe ('|') delimited - to avoid confusion with any usage of comma (',') in character / text attributes.] These csv files reside in the AWs S3 bucket ***(s3://uw211dashboard-workbucket)***.
+There are No data processing needs for the dashboard, except for basic data aggregation and cleansing if necessary. The data are downloaded into csv files. [The attributes in csv files are pipe ('|') delimited - to avoid confusion with any usage of comma (',') in character / text attributes.] These csv files reside in the AWs S3 bucket ***(s3://uw211dashboard-workbucket)***.
 
 These csv files in the S3 bucket are loaded into their respective staging tables (the files and staging tables have one-to-one correspondence). The data from staging tables are then moved into core tables of the respective data segments. The dashboard tools (e.g., Tableau), used for analytics reporting on the data, use core tables. 
 
