@@ -4,7 +4,9 @@ Apache Airflow is used to incrementally update data in the 211Dashboard project'
 
 **Scrape_Data &rarr; Load_Data**
 
-Where, in the example above, **Scrape_Data** could represent a Python Operator class that fetches the data from some URL and **Load_Data** could be a PostgreSQL Operator class that uses a `copy` command to load a CSV file into a database table. The important thing to note is that **Load_Data** won't run until **Scrape_Data** is complete, thus, defining the relationship and dependencies between these tasks within the broader pipeline.
+Where, in the example above, **Scrape_Data** could represent a Python Operator class that fetches the data from some URL and **Load_Data** could be a PostgreSQL Operator class that uses a `copy` command to load a CSV file into a database table. The important thing to note is that **Load_Data** won't run until **Scrape_Data** is complete, thus, defining the relationship and dependencies between these tasks within the broader pipeline. A more complete example of a DAG is depicted below. This image shows the 211Dashboard's Weekly update DAG.
+
+[insert image here]
 
 ## 211Dashboard Dags
 
