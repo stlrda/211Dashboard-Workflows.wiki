@@ -18,4 +18,4 @@ The wiki pages in this repo primarily describe 1) the data/database 2) the airfl
 If you are interested in learning about the airflow pipeline and how to potentially add new DAGs/tasks, visit the following wiki pages for help:
 * [Airflow Design](https://github.com/stlrda/211Dashboard-Workflows/wiki/Airflow-Design)
 * [Class Methods & Airflow Callables](https://github.com/stlrda/211Dashboard-Workflows/wiki/Class-Methods-&-Airflow-Callables)
-* [Manual Update & Refresh DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs)
+* [Manual Update & Refresh DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs)
