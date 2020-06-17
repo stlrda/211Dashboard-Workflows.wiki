@@ -10,7 +10,9 @@ Currently, there are 5 main sources of data:
 4. [Community Conditions](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data-Collection) (i.e. Census) data
 5. Community Funding data
 
-The wiki pages in this repo primarily describe 1) the data/database 2) the airflow pipeline development/config. If you are interested in learning more about the data that makes up this project or the actual database design, see the following wiki pages:
+### Project Details
+
+The wiki pages in this repo primarily describe **1)** the data/database **2)** the airflow pipeline development/config. If you are interested in learning more about the data that makes up this project or the actual database design, see the following wiki pages:
 * [Census Data Collection](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data-Collection)
 * [Data Architecture](https://github.com/stlrda/211Dashboard-Workflows/wiki/Data-Architecture)
 * [Unemployment Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Unemployment-Data)
