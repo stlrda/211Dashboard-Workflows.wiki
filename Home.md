@@ -11,11 +11,11 @@ Currently, there are 5 main sources of data:
 * Community Funding data
 
 The wiki pages in this repo primarily describe 1) the data/database 2) the airflow pipeline development/config. If you are interested in learning more about the data that makes up this project or the actual database design, see the following wiki pages:
-* []()
-* []()
-* []()
+* [Airflow Design](https://github.com/stlrda/211Dashboard-Workflows/wiki/Airflow-Design)
+* [Class Methods & Airflow Callables](https://github.com/stlrda/211Dashboard-Workflows/wiki/Class-Methods-&-Airflow-Callables)
+* [Manual Update & Refresh DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs)
 
 If you are interested in learning about the airflow pipeline and how to potentially add new DAGs/tasks, visit the following wiki pages for help:
-* []()
-* []()
-* []()
+* [Census Data Collection](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data-Collection)
+* [Data Architecture](https://github.com/stlrda/211Dashboard-Workflows/wiki/Data-Architecture)
+* [Unemployment Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Unemployment-Data)
