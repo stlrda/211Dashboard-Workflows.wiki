@@ -6,6 +6,6 @@ Currently, there are 5 main sources of data:
 * COVID-19 data
     * This data is taken from the [covid_daily_viz project](https://github.com/slu-openGIS/covid_daily_viz) (maintained by RDA member and Saint Louis University faculty Chris Prener).
 * [Unemployment data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Unemployment-Data) (both weekly claims and monthly statistics)
-* 211 Calls data - 211 is a community support service provided by the United Way
+* [United Way 2-1-1](https://helpingpeople.org/united-way-2-1-1/) call data
 * Community Conditions (i.e. Census) data - see more info [here]()
 * Community Funding data
