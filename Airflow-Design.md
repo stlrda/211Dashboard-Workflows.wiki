@@ -16,7 +16,7 @@ There are 5 main DAGs within this project. The description and components of eac
     - This DAG creates the database environment at "startup" time. 
     - Creates and defines all database tables
     - Backfills unemployment data (2019)
-    - Populates "static" data tables (e.g. Census data, funding data)
+    - Populates "static" data tables (e.g. Census data, funding data, crosswalk mappings, areas of interest)
 
 2. **Daily DAG**
     - This DAG runs daily to keep the COVID-19 and United Way 211 data up-to-date.
@@ -29,7 +29,11 @@ There are 5 main DAGs within this project. The description and components of eac
 
 5. **Manual Update DAG**
     - Planning to use this DAG to manually trigger the update of "static" data in the database.
-    - This includes Funding data and Census data, maybe more (?)
-    - Note everything will most likely get updated (if "static" files aren't updated in the AWS S3 bucket, DAG will end up pulling in the exact same data as before).
+    - This includes Funding data, Census data, HUD Crosswalk mapping data, and the project's areas of interest file.
+    - Upon triggering this DAG, all of these data will be updated. So if you haven't actually updated some (or more) of these files, that's okay. The DAG will simply trigger the update and will just use the existing data files. So as long as all the correct files are still in the S3 bucket, no information will be lost when triggering this DAG.
 
-More to Come!
+6. **Refresh DAG**
+    - This DAG must be manually triggered and it "refreshes" both the COVID and Unemployment Claims data (by "refresh" we mean all the data in the core table is wiped out and then filled back in again - this method can grab any changes to "past" data).
+    - When triggered, this DAG sets the "last success" timestamp for both the Daily and Weekly DAGs, so that the next time those DAGs run the data is completely refreshed.
+    - If you don't want to wait for the Daily or Weekly DAG to run on its own time, after triggering this Refresh DAG you may also trigger the Daily/Weekly DAG to perform an *immediate* refresh of the data.
+    - This DAG is not expected to be triggered often. More info can be found 
