@@ -36,4 +36,4 @@ There are 5 main DAGs within this project. The description and components of eac
     - This DAG must be manually triggered and it "refreshes" both the COVID and Unemployment Claims data (by "refresh" we mean all the data in the core table is wiped out and then filled back in again - this method can grab any changes to "past" data).
     - When triggered, this DAG sets the "last success" timestamp for both the Daily and Weekly DAGs, so that the next time those DAGs run the data is completely refreshed.
     - If you don't want to wait for the Daily or Weekly DAG to run on its own time, after triggering this Refresh DAG you may also trigger the Daily/Weekly DAG to perform an *immediate* refresh of the data.
-    - This DAG is not expected to be triggered often. More info can be found 
+    - This DAG is not expected to be triggered often. More info can be found at the [Manual Update & Refresh DAGs wiki](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs).
