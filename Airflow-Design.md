@@ -31,6 +31,7 @@ There are 5 main DAGs within this project. The description and components of eac
     - Planning to use this DAG to manually trigger the update of "static" data in the database.
     - This includes Funding data, Census data, HUD Crosswalk mapping data, and the project's areas of interest file.
     - Upon triggering this DAG, all of these data will be updated. So if you haven't actually updated some (or more) of these files, that's okay. The DAG will simply trigger the update and will just use the existing data files. So as long as all the correct files are still in the S3 bucket, no information will be lost when triggering this DAG.
+    - More info can be found at the [Manual Update & Refresh DAGs wiki](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs).
 
 6. **Refresh DAG**
     - This DAG must be manually triggered and it "refreshes" both the COVID and Unemployment Claims data (by "refresh" we mean all the data in the core table is wiped out and then filled back in again - this method can grab any changes to "past" data).
