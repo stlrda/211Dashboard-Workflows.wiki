@@ -82,7 +82,7 @@ In total, each of the census data folders should have 17 folders within. The scr
 
 ## S3 Upload
 
-To upload to the S3 bucket you'll need the appropriate permissions. You will also need to use the AWS Command Line Interface (CLI), and run the following commands from within the directory where you are storing the collected data:
+To upload to the S3 bucket (*uw211dashboard-workbucket*) you'll need the appropriate permissions. You will also need to use the AWS Command Line Interface (CLI), and run the following commands from within the directory where you are storing the collected data:
 
 `aws s3 cp census_county s3://uw211dashboard-workbucket/census_county --recursive`
 
