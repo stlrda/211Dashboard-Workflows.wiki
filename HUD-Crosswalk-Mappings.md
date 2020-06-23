@@ -1,6 +1,6 @@
 ## Understanding the Data
 
-The U.S. Department of Housing and Urban Development (HUD) supplies the Crosswalk files for mapping zip codes to census geographies, and vice versa. The summary below provides valuable insight into the nature and purpose of these data files.
+The U.S. Department of Housing and Urban Development (HUD) supplies the Crosswalk files for mapping zip codes to census geographies, and vice versa. The summary below comes directly from the HUD website and provides valuable insight into the nature/purpose of these data files.
 
 > One of the many challenges that social science researchers and practitioners face is the difficulty of relating United States Postal Service (USPS) ZIP codes to Census Bureau geographies. There are valuable data available only at the ZIP code level that, when combined with demographic data tabulated at various Census geography levels, could open up new avenues of exploration.
 
