@@ -13,7 +13,7 @@ class Scraper
 ```
 This is a simple class that was built to extract and transform data. Originally designed to handle the fetching of data from a URL, this class also has methods that transform "static" files in an AWS S3 bucket.
 
-*```python
+* ```python
 url
 ```
 
