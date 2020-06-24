@@ -98,6 +98,17 @@ s3_transform_to_s3(self, data, output_filename, resource_path, transformer, sep=
 ```python
 class Database
 ```
+A simple class used to upload `.csv` files from the project's S3 bucket to the PostgrSQL database. The main method of this class `csv_to_table` uses a SQL `copy` command to quickly load data into the appropriate database tables.
 
-## Airflow Callables
-This section describes the functions (aka "callables") that are used by Airflow's Python Operators throughout this workflow. The callables utilize the classes and methods described above to complete a specific task. Tasks include downloading data from the web and saving it as a flat file in s3, copying flat files to database tables, or transforming static files to make the data more compatible with the database.
+```python 
+Config
+```
+* An instance of the Config class. This is a **required** argument of the database class and is used to define the following class variables:
+    * `host` *string*: PostgreSQL database connection string
+    * `username` *string*: PostgreSQL database username
+    * `password` *string*: PostgreSQL database password
+    * `port` *numeric*: PostgreSQL database port
+    * `dbname` *string*: PostgreSQL database name
+    * `bucket_name` *string*: name of the S3 bucket (data source) to connect to
+    * `aws_access_key_id` *string*: AWS access key
+    * `aws_secret_access_key` *string*: AWS secret access key 
