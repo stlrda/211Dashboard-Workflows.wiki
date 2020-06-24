@@ -1,12 +1,12 @@
 ## Python - classes & methods
 This section describes the various Python classes and their methods used throughout this project. The hope is that developers can easily add new functionality to this workflow (e.g. another data source) without having to dive too deep into the source code. 
 
-### Config
+## Config
 ```python
 class Config
 ```
 
-### Scraper
+## Scraper
 
 ```python
 class Scraper
@@ -53,7 +53,7 @@ api_to_s3(self, filename, table_name, limit=2000)
     * `limit` *numeric*: number of records to fetch from API
 
 
-### Database
+## Database
 
 ```python
 class Database
