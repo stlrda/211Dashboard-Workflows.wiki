@@ -33,3 +33,5 @@ This DAG is very unique and is not expected to be utilized often. We decided to 
     * Again, all data will be refreshed starting from 2019-01-01 when triggering this DAG.
 
 ** NOTE: Data is refreshed from 2019-01-01 onward because this project is only concerned with data after 2019-01-01.
+
+Once triggering this DAG, you (as a user/maintainer) technically won't need to do anything else. The DAG simply updates the "last success run" date for both the record where `run_cd` = 'WKLY_ALL' (unemployment claims) and where `run_cd` = 'DLY_ALL' (COVID) in the `cre_last_success_run_dt` table. Updating these dates will then affect the migration of data from staging to core the next time the Daily Dag and Weekly DAG run. However, if you would like to see a refresh immediately you may trigger the Refresh DAG and then trigger the Daily/Weekly DAG.
