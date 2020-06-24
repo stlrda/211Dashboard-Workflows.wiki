@@ -112,3 +112,28 @@ Config
     * `bucket_name` *string*: name of the S3 bucket (data source) to connect to
     * `aws_access_key_id` *string*: AWS access key
     * `aws_secret_access_key` *string*: AWS secret access key 
+
+```python 
+connect(self)
+```
+* Method to create database connection object `conn`. Uses the various database class variables to make connection. This connection must be made before loading data to the database.
+
+```python 
+connect_s3_source(self)
+```
+* Method to create AWS S3 connection object `s3_conn`. Uses the various AWS class variables to make connection. This connection must be made before loading data to the database.
+
+```python
+csv_to_table(self, filename, table_name, sep=',', nullstr='NaN')
+```
+* Main method used to load data from flat files within the S3 bucket to database tables. Uses a PostgreSQL `copy` command to efficiently load data.
+* Arguments:
+    * `filename` *string*: name of data file within S3 to be uploaded to the database
+    * `table_name` *string*: name of the database table to copy data to
+    * `sep` *string*: CSV file delimiter
+    * `nullstr` *string*: string assigned to null values in CSV file
+
+```python
+close(self)
+```
+* Method closes PostgreSQL database connection. AWS connection automatically closes after set time.
