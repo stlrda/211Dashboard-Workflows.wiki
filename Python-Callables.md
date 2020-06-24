@@ -31,6 +31,7 @@ def scrape_transform(**kwargs):
                           transformer=kwargs['transformer'], 
                           sep=kwargs['sep'])
 ```
+```python
 def transform_static_s3(**kwargs):
     '''Calls "s3_transform_to_s3" method of Scraper class'''
     s = Scraper(None, Config)  # None type url
@@ -40,6 +41,7 @@ def transform_static_s3(**kwargs):
                          resource_path=kwargs['resource_path'],
                          transformer=kwargs['transformer'],
                          sep=kwargs['sep'])
+```
 ```python
 def load_file(**kwargs):
     '''Calls "csv_to_table" method of Database class'''
