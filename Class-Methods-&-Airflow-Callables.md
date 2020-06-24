@@ -13,18 +13,18 @@ from airflow.hooks.base_hook import BaseHook
 DATABASE_CONN = BaseHook.get_connection('postgres_default')
 ```
 The `_CONN` objects produce the following class variables:
-* DATABASE_USERNAME
-* DATABASE_PASSWORD
-* DATABASE_PORT
-* DATABASE_NAME
-* S3_BUCKET = S3_CONN.schema
-* AWS_ACCESS_KEY_ID = S3_CONN.login
-* AWS_SECRET_ACCESS_KEY = S3_CONN.password
-* AWS_REGION_NAME = json.loads(S3_CONN.extra)['region_name']
-* API_TOKEN = json.loads(MO_API_CONN.extra)['token']
-* API_HOST = MO_API_CONN.host
-* API_USER_EMAIL = MO_API_CONN.login
-* API_USER_PWD = MO_API_CONN.password
+* `DATABASE_USERNAME` *string*: PostgreSQL DB username
+* `DATABASE_PASSWORD` *string*: PostgreSQL DB password
+* `DATABASE_PORT` *numeric*: PostgreSQL DB port
+* `DATABASE_NAME` *string*: PostgreSQL DB name
+* `S3_BUCKET` *string*: AWS S3 bucket name
+* `AWS_ACCESS_KEY_ID` *string*: AWS access key
+* `AWS_SECRET_ACCESS_KEY` *string*: AWS secret access key
+* `AWS_REGION_NAME` *string*: AWS region name
+* `API_TOKEN` *string*: API access token
+* `API_HOST` *string*: API base URL
+* `API_USER_EMAIL` *string*: API user email
+* `API_USER_PWD` *string*: API user password
 
 ## Scraper
 
