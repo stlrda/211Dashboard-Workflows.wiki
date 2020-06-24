@@ -23,3 +23,5 @@ If you are interested in learning about the airflow pipeline and how to potentia
 * [Manual Update & Refresh DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs)
 * [Python Classes](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Classes)
 * [Python Callables](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Callables)
+
+## Project Architecture
