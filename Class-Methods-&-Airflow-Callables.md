@@ -51,6 +51,26 @@ api_to_s3(self, filename, table_name, limit=2000)
     * `table_name` *string*: name of data set fetched from API
     * `limit` *numeric*: number of records to fetch from API
 
+```python
+url_transform_to_s3(self, filename, transformer, sep='|')
+```
+* Method used to fetch data from a URL and transform that data before uploading the data to S3 bucket.
+* Arguments:
+    * `filename` *string*: name given to data file uploaded to S3
+    * `transformer` *function*: transformation function applied to data at URL (functions defined in and called from `/scripts/url_transformers.py`
+    * `sep` *string*: CSV file delimiter
+
+```python
+s3_transform_to_s3(self, data, output_filename, resource_path, transformer, sep='|')
+```
+* Method used to transform static data files within the S3 bucket. Method uses the `data` argument to identify which files need transformation before uploading the transformed files back to the S3 bucket.
+* Arguments:
+    * `data` *string*: file or folder name in which the data for transformation can be found
+    * `output_filename` *string*: name given to transformed data file uploaded to S3
+    * `resource_path` *string*: path to project's `/resources` directory; used to load JSON files as dictionary objects that can be used to guide transformations
+    * `transformer` *function*: transformation function applied to data in S3 (functions defined in and called from `/scripts/s3_transformers.py`
+    * `sep` *string*: CSV file delimiter
+
 
 ## Database
 
