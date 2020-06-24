@@ -15,7 +15,7 @@ This is a simple class that was built to extract and transform data. Originally 
 
 * ```python 
 url
-* ```
+```
 
   A URL string where the scraper will begin scraping data from. This is a required argument; however, if you are using the scraper for transformation of static files in an S3 bucket, the url parameter is not used and can be set to `None`.
 
