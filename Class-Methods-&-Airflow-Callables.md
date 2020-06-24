@@ -26,8 +26,8 @@ Config
     * `aws_access_key_id`: <string> AWS access key
     * `aws_secret_access_key`: <string> AWS secret access key
     * `api_token`: <string> API token for API configured in Config class 
-    * `api_token`: <string> API token for API configured in Config class
-    * `api_token`: <string> API token for API configured in Config class  
+    * `api_user_email`: <string> email associated with API
+    * `api_user_pwd`: <string> password associated with API  
 
 ### Database
 
