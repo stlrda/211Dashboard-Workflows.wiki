@@ -1,5 +1,4 @@
-## Python - classes & methods
-This section describes the various Python classes and their methods used throughout this project. The hope is that developers can easily add new functionality to this workflow (e.g. another data source) without having to dive too deep into the source code. 
+This section describes the various Python classes and their methods used throughout this project. The goal is that future developers (or maintainers) can utilize this wiki to better understand the code, and consequently, add additional features/functionality as needed. Below you will find a detailed description of 3 Classes and their methods.
 
 ## Config
 ```python
