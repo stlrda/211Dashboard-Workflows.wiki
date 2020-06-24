@@ -4,6 +4,14 @@ This section describes the various Python classes and their methods used through
 ```python
 class Config
 ```
+This class uses Airflow's `BaseHook` class to set connection details for the project's database, S3 bucket, and APIs. The config class is currently only configured to accept API connection details from the [data.mo.gov](https://data.mo.gov/) API; however, additional connections can be configured as needed.
+
+All connections must be defined within Airflow, then they can be extracted by running the following commands:
+```python
+from airflow.hooks.base_hook import BaseHook
+
+DATABASE_CONN = BaseHook.get_connection('postgres_default')
+```
 
 ## Scraper
 
