@@ -46,7 +46,7 @@ url_to_s3(self, filename, filters=None, nullstr='')
 ```python
 api_to_s3(self, filename, table_name, limit=2000)
 ```
-* Method used to fetch data from an API and upload as `.csv` file to S3 bucket. Designed for specific use with data.mo.gov API.
+* Method used to fetch data from an API and upload as `.csv` file to S3 bucket. Designed for specific use with [data.mo.gov](https://data.mo.gov/) API.
 * Arguments:
     * `filename` *string*: name given to data file uploaded to S3
     * `table_name` *string*: name of data set fetched from API
