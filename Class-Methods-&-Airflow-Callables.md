@@ -39,7 +39,7 @@ url_to_s3(self, filename, filters=None, nullstr='')
 * Method used to extract data from a URL and upload data as `.csv` file to the S3 bucket.
 * Arguments:
     * `filename` *string*: name given to data file uploaded to S3
-    * `filters` *dictionary*: `{column <string>: accepted values <list>}`
+    * `filters` *dictionary*: `{column <string>: accepted values <list>}` this argument is used to filter a specific column to only include a set of values
     * `nullstr` *string*: string assigned to null values upon writing to `.csv` file; only used when filtering
 
 ```python
