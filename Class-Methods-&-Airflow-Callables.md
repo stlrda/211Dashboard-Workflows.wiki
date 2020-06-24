@@ -58,5 +58,5 @@ api_to_s3(self, filename, table_name, limit=2000)
 class Database
 ```
 
-## Python - airflow callables
+## Airflow Callables
 This section describes the functions (aka "callables") that are used by Airflow's Python Operators throughout this workflow. The callables utilize the classes and methods described above to complete a specific task. Tasks include downloading data from the web and saving it as a flat file in s3, copying flat files to database tables, or transforming static files to make the data more compatible with the database.
