@@ -32,4 +32,4 @@ This DAG is very unique and is not expected to be utilized often. We decided to 
     * State governments will sometimes adjust past unemployment claims data. If you believe this is occurring with the MO unemployment claims data, it may be wise to do an occasional refresh of the claims data.
     * Again, all data will be refreshed starting from 2019-01-01 when triggering this DAG.
 
-** NOTE: Data is refreshed from 2019-01-01 onward because this project only is concerned with data after 2019-01-01.
+** NOTE: Data is refreshed from 2019-01-01 onward because this project is only concerned with data after 2019-01-01.
