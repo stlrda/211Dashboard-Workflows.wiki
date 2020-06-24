@@ -13,5 +13,11 @@ From its conception, the 211Dashboard project has wanted to provide both county 
 Eventually, this data should be collected via API request. However, because we never realized there was an API until late in the development process and because we are already having project maintainers collect census data manually, we figured it'd be easiest (for the time being) to make this process manual.
 
 ### Steps
-1. Navigate to [www.huduser.gov/portal/datasets/usps_crosswalk.html](https://www.huduser.gov/portal/datasets/usps_crosswalk.html).
-2. Do something
+1. Create a folder named `crosswalk`.
+2. Navigate to [www.huduser.gov/portal/datasets/usps_crosswalk.html](https://www.huduser.gov/portal/datasets/usps_crosswalk.html).
+3. Select the **Data** tab.
+4. Under "Select Crosswalk Type" select **ZIP_COUNTY**/**COUNTY_ZIP**/**TRACT_ZIP**.
+    - Note: you need to download all three file types.
+5. Under "Select Data Year and Quarter" choose the most recent quarter (e.g. **1st Quarter 2020**).
+6. Make sure all three `.xlsx` downloads are placed into the `crosswalk` folder.
+7. Upload the folder (and its contents) to S3 bucket: 
