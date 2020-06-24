@@ -1,13 +1,10 @@
-Here I'll talk about the various datasets that are involved in the manual update process.
+## Manual Update
 
-This process is expected to occur periodically over the next couple of years.
+There are 4 data types within this project that are integrated with the Manual Update DAG.
 
+1. Census
+2. Funding
+3. Crosswalk mapping
+4. Areas of interest
 
------ NOTES -------
-
-Data to be updated:
-- covid-19 data (in case the reporting method changes and the data source changes past data; what is the likelihood?)
-- unemployment claims (similar reason as above... past claims numbers may be adjusted - ?)
-- Census data (current data is from 2018, what about the 2020 census?? - best way to make this happen? Must it be by Tract and County?)
-- Funding data? If this will be updated, we need to discuss with Paul to learn more about the current process for recording funding data (e.g. multiple excel sheets? single excel sheet? Who does this anyway?)
-- Areas of interest?? Should we make this editable??? How would this file work with the Zip-Tract-Geoid table???
+Since all of these data sources come from static `.csv` or `.xlsx` files within the project's S3 directory (`uw211dashboard-workbucket`), the Manual Update DAG utilizes the `s3_transform_to_s3` method of the `Scraper` class (see `scraper.py` and ).
