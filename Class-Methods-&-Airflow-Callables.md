@@ -22,12 +22,12 @@ url
 Config
 ```
 * An instance of the Config class. This is a **required** argument of the scraper class and is used to define the following class variables:
-    * `bucket_name` *str*: name of the S3 bucket (data source/sink) to connect to
-    * `aws_access_key_id`: <string> AWS access key
-    * `aws_secret_access_key`: <string> AWS secret access key
-    * `api_token`: <string> API token for API configured in Config class 
-    * `api_user_email`: <string> email associated with API
-    * `api_user_pwd`: <string> password associated with API  
+    * `bucket_name` *string*: name of the S3 bucket (data source/sink) to connect to
+    * `aws_access_key_id` *string*: AWS access key
+    * `aws_secret_access_key` *string*: AWS secret access key
+    * `api_token` *string*: API token for API configured in Config class 
+    * `api_user_email` *string*: email associated with API
+    * `api_user_pwd` *string*: password associated with API  
 
 ### Database
 
