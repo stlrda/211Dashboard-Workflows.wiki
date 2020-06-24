@@ -31,10 +31,10 @@ There are 5 main DAGs within this project. The description and components of eac
     - Planning to use this DAG to manually trigger the update of "static" data in the database.
     - This includes Funding data, Census data, HUD Crosswalk mapping data, and the project's areas of interest file.
     - Upon triggering this DAG, all of these data will be updated. So if you haven't actually updated some (or more) of these files, that's okay. The DAG will simply trigger the update and will just use the existing data files. So as long as all the correct files are still in the S3 bucket, no information will be lost when triggering this DAG.
-    - More info can be found at the [Manual Update & Refresh DAGs wiki](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs).
+    - More info can be found at [Manual Update & Refresh DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs).
 
 6. **Refresh DAG**
     - This DAG must be manually triggered and it "refreshes" both the COVID and Unemployment Claims data (by "refresh" we mean all the data in the core table is wiped out and then filled back in again - this method can grab any changes to "past" data).
     - When triggered, this DAG sets the "last success" timestamp for both the Daily and Weekly DAGs, so that the next time those DAGs run the data is completely refreshed.
     - If you don't want to wait for the Daily or Weekly DAG to run on its own time, after triggering this Refresh DAG you may also trigger the Daily/Weekly DAG to perform an *immediate* refresh of the data.
-    - This DAG is not expected to be triggered often. More info can be found at the [Manual Update & Refresh DAGs wiki](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs).
+    - This DAG is not expected to be triggered often. More info can be found at [Manual Update & Refresh DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs).
