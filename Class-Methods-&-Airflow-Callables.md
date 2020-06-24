@@ -16,9 +16,18 @@ This is a simple class that was built to extract and transform data. Originally 
 ```python 
 url
 ```
+* A URL string where the scraper will begin scraping data from. This is a **required** argument; however, if you are using the scraper for transformation of static files in an S3 bucket (method: `s3_transform_to_s3`), the url parameter is not used and can be set to `None`.
 
-  A URL string where the scraper will begin scraping data from. This is a required argument; however, if you are using the scraper for transformation of static files in an S3 bucket (method: `s3_transform_to_s3`), the url parameter is not used and can be set to `None`.
-
+```python 
+Config
+```
+* An instance of the Config class. This is a **required** argument of the scraper class and is used to define the following class variables:
+    * `bucket_name`: <string> the name of the S3 bucket (data source/sink) to connect to
+    * `aws_access_key_id`: <string> AWS access key
+    * `aws_secret_access_key`: <string> AWS secret access key
+    * `api_token`: <string> API token for API configured in Config class 
+    * `api_token`: <string> API token for API configured in Config class
+    * `api_token`: <string> API token for API configured in Config class  
 
 ### Database
 
