@@ -29,6 +29,12 @@ Config
     * `api_user_email` *string*: email associated with API
     * `api_user_pwd` *string*: password associated with API  
 
+```python 
+connect_s3_sink(self)
+```
+* Method to create AWS S3 connection object `s3_conn`. Uses the various AWS class variables to make connection.
+
+
 ### Database
 
 ```python
