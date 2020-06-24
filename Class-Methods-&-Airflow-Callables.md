@@ -39,8 +39,19 @@ url_to_s3(self, filename, filters=None, nullstr='')
 ```
 * Method used to extract data from a URL and upload data as `.csv` file to the S3 bucket.
 * Arguments:
-    * `filename` *string*: name given to data file moving to S3
-    * `filters` *dict*: `{column <string>: accepted values <list>}`  
+    * `filename` *string*: name given to data file uploaded to S3
+    * `filters` *dictionary*: `{column <string>: accepted values <list>}`
+    * `nullstr` *string*: string assigned to null values upon writing to `.csv` file; only used when filtering
+
+```python
+api_to_s3(self, filename, table_name, limit=2000)
+```
+* Method used to fetch data from an API and upload as `.csv` file to S3 bucket. Designed for specific use with data.mo.gov API.
+* Arguments:
+    * `filename` *string*: name given to data file uploaded to S3
+    * `table_name` *string*: name of data set fetched from API
+    * `limit` *numeric*: number of records to fetch from API
+
 
 ### Database
 
