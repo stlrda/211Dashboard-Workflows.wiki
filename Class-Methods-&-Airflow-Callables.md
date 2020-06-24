@@ -32,8 +32,15 @@ Config
 ```python 
 connect_s3_sink(self)
 ```
-* Method to create AWS S3 connection object `s3_conn`. Uses the various AWS class variables to make connection.
+* Method to create AWS S3 connection object `s3_conn`. Uses the various AWS class variables to make connection. This connection must be made before using any other class method.
 
+```python
+url_to_s3(self, filename, filters=None, nullstr='')
+```
+* Method used to extract data from a URL and upload data as `.csv` file to the S3 bucket.
+* Arguments:
+    * `filename` *string*: name given to data file moving to S3
+    * `filters` *dict*: `{column <string>: accepted values <list>}`  
 
 ### Database
 
