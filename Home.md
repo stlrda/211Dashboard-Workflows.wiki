@@ -1,8 +1,8 @@
 ## Welcome to the 211Dashboard-Workflows wiki!
 
-[[images/logo_screenshot.PNG]]
-
 #### Here you will find some great information about the data found in the 211Dashboard Project's database and some of the configuration details for the project's data pipeline. This project was a joint effort by the [St. Louis Regional Data Alliance (RDA)](https://stldata.org/) and [Daugherty Business Solutions](https://www.daugherty.com/). The project was designed in the wake of the COVID-19 pandemic with the intention to inform the public and government officials about the health and vulnerability of our St. Louis and Missouri communities. It is our hope that this project encourages organizations to share additional data resources so that we can begin to truly understand the impacts of COVID-19 (and other disasters) so that we may better serve our communities. We also encourage other city/states to utilize the tools and code described in this repository to recreate similar efforts for their home communities.
+
+[[images/logo_screenshot.PNG]]
 
 ### The Data
 Currently, there are 5 main sources of data:
