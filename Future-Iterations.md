@@ -10,4 +10,6 @@ That's all I have for project improvements at the moment. Stay tuned.
 
 ## Endless Possibilities
 
-Seriously though, the possibilities are endless! We really hope to see this project continue to expand and incorporate more data. Hopefully we've inspired some companies/organizations to share additional data, so that we may best assess and serve the needs of our local communities. This project (and others like it) have such amazing potential. Big "thank you" to the St. Louis RDA for letting us help build this out.
+Seriously though, the possibilities are endless! We really hope to see this project continue to expand and incorporate more data. Hopefully we've inspired some companies/organizations to share additional data, so that we may best assess and serve the needs of our local communities.
+
+Big "thank you" to the St. Louis RDA for letting us help build this out!
