@@ -15,17 +15,17 @@ Currently, there are 5 main sources of data:
 
 ### Project Details
 
-The wiki pages in this repo primarily describe **1)** the data/database **2)** the airflow pipeline development/config. If you are interested in learning more about the data that makes up this project or the actual database design, see the following wiki pages:
-* [Census Data Collection](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data-Collection)
+The wiki pages in this repo primarily describe **1)** the airflow pipeline development/configuration **2)** the data/database. If you are interested in learning about the airflow pipeline and how to potentially add new DAGs/tasks, visit the following wiki pages for help:
+* [Airflow Design](https://github.com/stlrda/211Dashboard-Workflows/wiki/Airflow-Design)
+* [Update DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs)
+* [Project Code](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Classes)
+
+If you are interested in learning more about the data that makes up this project or the actual database design, see the following wiki pages:
 * [Data Architecture](https://github.com/stlrda/211Dashboard-Workflows/wiki/Data-Architecture)
-* [HUD Crosswalk Mappings](https://github.com/stlrda/211Dashboard-Workflows/wiki/HUD-Crosswalk-Mappings)
+* [Census Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data-Collection)
+* [HUD Crosswalk Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/HUD-Crosswalk-Mappings)
 * [Unemployment Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Unemployment-Data)
 
-If you are interested in learning about the airflow pipeline and how to potentially add new DAGs/tasks, visit the following wiki pages for help:
-* [Airflow Design](https://github.com/stlrda/211Dashboard-Workflows/wiki/Airflow-Design)
-* [Manual Update & Refresh DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs)
-* [Python Classes](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Classes)
-* [Python Callables](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Callables)
 
 ## Project Architecture
 The simple architecture diagram below gives a very general overview of the 211Dashboard project. Originally, the 2-1-1 data from the United Way was to be included in the 211Dashboard database; however, United Way did not want the data leaving their servers. So as of 6/25/2020 we are planning to connect the end product (the Tableau dashboard) to both data sources: the PostgreSQL 211Dashboard database and the MySQL United Way 2-1-1 database. This repository contains the code to configure the input/output data flow with Airflow and to build the 211Dashboard database. The next step is to use what this repository creates to create the public-facing dashboard in Tableau.
