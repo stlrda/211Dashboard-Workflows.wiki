@@ -25,3 +25,4 @@ If you are interested in learning about the airflow pipeline and how to potentia
 * [Python Callables](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Callables)
 
 ## Project Architecture
+[[images/architecture_screenshot.PNG]]
