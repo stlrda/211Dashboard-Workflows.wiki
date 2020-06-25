@@ -4,7 +4,7 @@
     * [Airflow Design][airflow]
     * [Data Architecture][arch]
     * [The Code][code]
-    * [Data Update Config][update]
+    * [Update Config][update]
 * About the Data
     * [Census][census]
     * [HUD Crosswalks][hud]
