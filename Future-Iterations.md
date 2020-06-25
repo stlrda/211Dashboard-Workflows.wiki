@@ -3,7 +3,7 @@
 While we are extremely happy with the progress we've made thus far, there is always room for improvement! In this section, I'll outline some important "features" that I believe are necessary to fully realize the potential of this project.
 
 1. Automate the collection of all data sources
-    * Currently, there's 4 data sources that aren't truly automated, meaning they require some manual intervention to actually get the data into the database.
+    * Currently, there's 4 data sources that aren't truly automated, meaning they require some human intervention to actually get the data into the database.
 
 ## Endless Possibilities
 
