@@ -15,12 +15,12 @@ Currently, there are 5 main sources of data:
 
 ### Project Details
 
-The wiki pages in this repo primarily describe **1)** the airflow pipeline development/configuration **2)** the data/database. If you are interested in learning about the airflow pipeline and how to potentially add new DAGs/tasks, visit the following wiki pages for help:
+The wiki pages in this repo primarily describe **1)** the airflow pipeline development/configuration **2)** the data/database. If you are interested in learning about the airflow pipeline and how to potentially add new DAGs/tasks, visit the following wiki pages for more information:
 * [Airflow Design](https://github.com/stlrda/211Dashboard-Workflows/wiki/Airflow-Design)
 * [Update DAGs](https://github.com/stlrda/211Dashboard-Workflows/wiki/Manual-Update-&-Refresh-DAGs)
 * [Project Code](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Classes)
 
-If you are interested in learning more about the data that makes up this project or the actual database design, see the following wiki pages:
+If you are interested in learning more about the database design, the data load methodology, or the actual data that makes up this project, see the following wiki pages:
 * [Data Architecture](https://github.com/stlrda/211Dashboard-Workflows/wiki/Data-Architecture)
 * [Census Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/Census-Data-Collection)
 * [HUD Crosswalk Data](https://github.com/stlrda/211Dashboard-Workflows/wiki/HUD-Crosswalk-Mappings)
