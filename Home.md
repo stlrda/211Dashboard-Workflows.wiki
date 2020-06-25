@@ -25,4 +25,7 @@ If you are interested in learning about the airflow pipeline and how to potentia
 * [Python Callables](https://github.com/stlrda/211Dashboard-Workflows/wiki/Python-Callables)
 
 ## Project Architecture
+The simple architecture diagram below gives a very general overview of the 211Dashboard project. Originally, the 2-1-1 data from the United Way was to be included in the 211Dashboard database; however, United Way did not want the data leaving their servers. So as of 6/25/2020 we are planning to connect the end product (the Tableau dashboard) to both data sources: the PostgreSQL 211Dashboard database and the MySQL United Way 2-1-1 database. This repository contains the code to configure the input/output data flow with Airflow and to build the 211Dashboard database. The next step is to use what this repository creates to create the public-facing dashboard in Tableau.
+
 [[images/architecture_screenshot.PNG]]
+
